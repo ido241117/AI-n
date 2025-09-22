@@ -1,0 +1,27 @@
+Yêu cầu phi chức năng (Non-functional requirements)
+1. Hiệu suất (Performance)
+●Tốc độ phản hồi: Hệ thống phải có thời gian phản hồi nhanh, không quá 3 giây cho các tác vụ thông thường (ví dụ: đăng nhập, tìm kiếm gia sư, xem lịch hẹn).
+●Xử lý đồng thời: Hệ thống phải hỗ trợ ít nhất 10,000 người dùng đồng thời truy cập mà không ảnh hưởng đến hiệu suất.
+●Khả năng mở rộng: Hệ thống phải có khả năng mở rộng để đáp ứng sự gia tăng về số lượng sinh viên, gia sư và các hoạt động của chương trình trong tương lai.
+2. Khả năng sử dụng (Usability)
+●Giao diện trực quan: Giao diện người dùng phải thân thiện, dễ hiểu và dễ sử dụng cho tất cả các đối tượng (sinh viên, gia sư, quản lý).
+●Thiết kế đáp ứng (Responsive Design): Giao diện phải tương thích và hoạt động tốt trên nhiều loại thiết bị khác nhau, bao gồm máy tính để bàn, máy tính bảng và điện thoại di động.
+3. Yêu cầu về giao diện (UI/UX Requirements)
+●Thiết kế đồng nhất: Giao diện phải có thiết kế đồng nhất về màu sắc, font chữ và bố cục trên toàn hệ thống.
+●Thông báo rõ ràng: Hệ thống phải cung cấp thông báo rõ ràng và kịp thời cho các hành động của người dùng (ví dụ: đặt lịch thành công, hủy lịch).
+●Hỗ trợ người dùng: Cung cấp các công cụ gợi ý hoặc hướng dẫn để người dùng dễ dàng làm quen với các tính năng.
+4. Bảo mật (Security)
+●Xác thực và phân quyền: Hệ thống phải tích hợp với HCMUT_SSO để đảm bảo việc xác thực và phân quyền dựa trên vai trò (sinh viên, gia sư, điều phối viên, v.v.).
+●Bảo vệ dữ liệu: Dữ liệu cá nhân của người dùng (hồ sơ, lịch hẹn, phản hồi) phải được mã hóa và bảo vệ khỏi các truy cập trái phép.
+●Kiểm tra lỗ hổng: Hệ thống phải được kiểm tra định kỳ để phát hiện và khắc phục các lỗ hổng bảo mật.
+5. Yêu cầu về tổ chức hệ thống (System Organization Requirements)
+●Cấu trúc module: Hệ thống phải được xây dựng theo cấu trúc module rõ ràng để dễ dàng phát triển và bảo trì.
+●Tích hợp: Các module phải được thiết kế để dễ dàng tích hợp với các hệ thống hiện có của trường (HCMUT_SSO, HCMUT_DATACORE, HCMUT_LIBRARY).
+●Tài liệu hóa: Mã nguồn và kiến trúc hệ thống phải được tài liệu hóa đầy đủ.
+6. Độ tin cậy (Reliability)
+●Khả năng hoạt động liên tục: Hệ thống phải hoạt động ổn định và sẵn sàng 24/7.
+●Phục hồi sau sự cố: Hệ thống phải có cơ chế sao lưu dữ liệu và phục hồi nhanh chóng trong trường hợp xảy ra sự cố.
+●Độ chính xác dữ liệu: Dữ liệu cá nhân được đồng bộ từ HCMUT_DATACORE phải luôn chính xác và nhất quán.
+7. Khả năng bảo trì (Maintainability)
+●Dễ dàng cập nhật: Mã nguồn phải được viết rõ ràng, có cấu trúc tốt để dễ dàng bảo trì và cập nhật các tính năng mới trong tương lai.
+●Tài liệu kỹ thuật: Phải có tài liệu chi tiết về thiết kế và kiến trúc hệ thống để hỗ trợ việc bảo trì.
